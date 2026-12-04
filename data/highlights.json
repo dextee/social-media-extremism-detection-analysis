@@ -1,0 +1,37 @@
+[
+  {
+    "citation": "Fillies et al., 2025",
+    "title": "German TikTok comments annotated for far-right extremism and hate speech",
+    "key_numbers": {"dataset_size": 10586, "hateful_share_pct": 13.76},
+    "finding": "13.76% of a 10,586-comment German TikTok dataset was hateful; extensive hate toward politicians (particularly Green Party members), women and immigrants.",
+    "url": "https://link.springer.com/article/10.1007/s44248-025-00020-y"
+  },
+  {
+    "citation": "Lewinsky et al., 2024",
+    "title": "Reciprocal Human-Machine Learning (RHML) for militant Jihadist preaching",
+    "key_numbers": {"dataset_size": 6000, "period": "2017-2018"},
+    "finding": "Analysis of 6,000 posts from Jihadist-associated Darknet forums (2017-2018) shows calls for violence could be better detected and understood using Reciprocal Human-Machine Learning.",
+    "url": "https://link.springer.com/article/10.1057/s41599-024-03920-7"
+  },
+  {
+    "citation": "Chakraborty et al., 2026",
+    "title": "ViolenceBanglaBERT for violence-instigating Bangla text",
+    "key_numbers": {"macro_f1": 0.75},
+    "finding": "ViolenceBanglaBERT achieved a macro F1-score of 0.75 on the study's test set, outperforming the other classifiers and existing approaches evaluated.",
+    "url": "https://link.springer.com/article/10.1007/s44163-026-01696-0"
+  },
+  {
+    "citation": "Nazarova et al., 2024",
+    "title": "Deepthreatexplainer: explainable threat detection on English tweets",
+    "key_numbers": {"macro_f1_pct": 81.24},
+    "finding": "81.24% macro F1 with an inherently explainable Bayesian logistic regression model on a newly created English tweet dataset, outperforming four classical machine learning models.",
+    "url": "https://link.springer.com/article/10.1007/s13278-024-01389-5"
+  },
+  {
+    "citation": "Lakomy, 2022",
+    "title": "Islamic State propaganda dissemination on the surface web",
+    "key_numbers": {"period": "2020-12 to 2021-06"},
+    "finding": "IS propaganda dissemination centred mainly on one Arabic domain linked to auxiliary services; URLs banned in 2020-2021 were usually quickly restored.",
+    "url": "https://link.springer.com/article/10.1057/s41284-022-00364-z"
+  }
+]
